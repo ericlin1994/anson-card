@@ -1,0 +1,1717 @@
+{
+  "type": "flex",
+  "altText": "陳信諺｜旺家全球有限公司 業務經理 電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#2B2824"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "地板、磁磚、開關插座，一站採購",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "1 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://anson.cardtaiwan.com/img/card1-9aa6ca25.jpg",
+              "size": "full",
+              "aspectRatio": "3:4",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+              }
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "position": "absolute",
+              "offsetBottom": "10px",
+              "offsetEnd": "10px",
+              "paddingTop": "4px",
+              "paddingBottom": "4px",
+              "paddingStart": "10px",
+              "paddingEnd": "10px",
+              "backgroundColor": "#2B2824CC",
+              "cornerRadius": "12px",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "點擊看更多資訊",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "住宅屋主・辦公業主・商空業主・設計師・批發採購・裝修師傅",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "2 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card2-eae8c1ee.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "從地板、磁磚到開關插座，一次備齊",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "3 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card3-a7d38801.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "BSMI 商檢合格・11 個木地板品牌・4 大系列開關插座",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "4 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card4-742db7ad.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "木地板有 11 個品牌",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "5 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card5-bb730125.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "四大系列，面板材質與色彩可選",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "6 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card6-54939ebe.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "手機・LINE・Email 都能聯絡",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "7 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F7VkuDwm3FN"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=tel&u=tel%3A0968567662"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://anson.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200&v=2026-12-31-1200#share=1&c=anson&src=https%3A%2F%2Fanson.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-31-1200"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://anson.cardtaiwan.com/img/card7-42bdb773.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=anson&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-lHHMpSQU"
+          }
+        }
+      }
+    ]
+  }
+}
