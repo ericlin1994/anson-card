@@ -55,7 +55,7 @@
   /* 主視覺底：真照片（客戶官網實拍，模糊壓暗）＋ 品牌深藍漸層疊在上面，
      漸層的 alpha 是為了讓白字與 logo 讀得出來 —— 換背景圖時這個 alpha 要重新調。 */
   .hero{position:relative;
-        background-image:linear-gradient(180deg,rgba(31,28,25,.82) 0%,rgba(43,40,36,.76) 46%,rgba(31,28,25,.84) 100%),
+        background-image:linear-gradient(180deg,rgba(244,238,226,.90) 0%,rgba(244,238,226,.84) 46%,rgba(244,238,226,.94) 100%),
                          url("hero-bg-cac9b659.jpg");
         background-size:cover,cover;
         background-position:center top,28% 30%;
@@ -782,7 +782,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b614';
+const BUILD = 'b617';
 const PAGE_VER = '2026-12-31-1200' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
@@ -2432,6 +2432,40 @@ bindRail();
 .rail .card>.svc{flex:1 1 auto;align-items:center}
 .rail .card>.creds{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
 .rail .card>.stats div{padding-top:30px;padding-bottom:30px}
+</style>
+<style id="light-site">
+/* light-site：米白底網站（取代深色 THEME_V3 的顏色；結構不動） */
+:root{--bg:#F4EEE2;--bg-2:#EBE3D3;--card:#FBF8F1;--sage:#E8DFCD;--on-dark:#2B2824;--on-dark-2:#4A433A;--gold-hi:#6F5329;--ink-brass:#6F5329}
+html,body{background:var(--bg);color:#2B2824}
+.hero{background-color:var(--bg);color:#2B2824}
+.hero::after{background:radial-gradient(120% 85% at 82% -12%,rgba(205,174,122,.22),transparent 62%)}
+.logo{color:#2B2824}.logo small{color:var(--ink-brass)}
+.portrait{border-color:#fff;background:#E8DFCD;box-shadow:0 10px 26px rgba(43,40,36,.22)}
+.portrait-ph{border-color:rgba(43,40,36,.35);color:#4A433A;background:rgba(43,40,36,.05)}
+.name{color:#2B2824}.name span{color:#4A433A}.role{color:#3A352F}.svcline{color:var(--ink-brass)}
+.slogan{color:#2B2824}.slogan i,.slogan .qline i{color:var(--ink-brass)}
+.tag,.trust span{color:#2B2824;background:rgba(251,248,241,.78);border-color:rgba(43,40,36,.30)}
+.sec-title{color:#3A352F}.sec-title em{color:var(--ink-brass)}
+.rail-hint{background:var(--bg);color:#2B2824}.rail-hint .arr{color:var(--ink-brass)}
+.count{color:#4A433A}.count b{color:#2B2824}
+.count.is-dots i{background-color:rgba(43,40,36,.22)}.count.is-dots i.on{background-color:var(--ink-brass)}
+.tip,footer{color:#4A433A}footer a{color:#4A433A;text-decoration-color:var(--ink-brass)}
+.rail-arrow{background:rgba(251,248,241,.96);border-color:rgba(111,83,41,.55);color:#2B2824}
+.rail-arrow:disabled{border-color:rgba(111,83,41,.25)}
+.btn:focus-visible,.topbar button:focus-visible,.rail-arrow:focus-visible,#service .sv-cta:focus-visible{outline-color:#6F5329}
+.topbar{background:linear-gradient(180deg,#F4EEE2 78%,rgba(244,238,226,.92) 100%);border-bottom:1px solid rgba(43,40,36,.14)}
+.dock{background:linear-gradient(180deg,rgba(244,238,226,.90) 0%,#F4EEE2 40%);border-top:1px solid rgba(43,40,36,.16)}
+.card,.about,.info,.mcard{background:var(--card);border-color:rgba(43,40,36,.10)}
+.card{box-shadow:0 6px 20px rgba(43,40,36,.12)}.card.is-center{box-shadow:0 10px 28px rgba(43,40,36,.18)}
+.info{box-shadow:0 6px 18px rgba(43,40,36,.10)}
+.stats div,#ach .ax-num>div{border:1px solid rgba(43,40,36,.14)}
+#case .cs-sub,#ach .ax-sub,#products .pd-sub,#products .pd-credit{color:#4A433A}
+#case figure,#ach .ax-time,#ach .ax-ph figure,#service .sv-card,#products .pd-card,#compare .cp{background:var(--card);border-color:rgba(43,40,36,.10)}
+.wall-head b{color:#2B2824}.wall-head span,.wall-head em{color:#4A433A}
+#shareScreen .ss-logo{color:#2B2824}#shareScreen .ss-logo small{color:var(--ink-brass)}
+#shareScreen .ss-tip,#shareScreen .ss-loading{color:#4A433A}
+#shareScreen .ss-bar{background:linear-gradient(180deg,rgba(244,238,226,.7) 0%,rgba(244,238,226,.97) 45%);border-top-color:rgba(43,40,36,.14)}
+.srcnote{border-color:rgba(43,40,36,.3);color:#4A433A}.srcnote b{color:#2B2824}
 </style>
 </body>
 </html>
